@@ -1,0 +1,10 @@
+{
+  "data_source": "synthetic_only",
+  "observations": 914,
+  "annualized_return": -0.01034951909899351,
+  "annualized_volatility": 0.04632369014285617,
+  "sharpe_zero_rate": -0.20144762886365772,
+  "max_drawdown": -0.12405208904711895,
+  "average_daily_turnover": 0.0022957938013146405,
+  "total_cost": 0.0010491777672007908
+}
